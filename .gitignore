@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+api-key
+env
+.env
+*.pt
+*.onnx
+assets/
